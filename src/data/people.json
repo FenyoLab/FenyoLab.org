@@ -97,14 +97,6 @@
       "projectDesc": "Rhea's research interests include the investigation of molecular targets that may affect the durability of HER2 targeted therapies in patients who have HER2 expressing gynecologic cancers. She is also interested in health care disparities, improving health literacy, and primary cancer prevention. "
     },
     {
-      "image": "/images/members/michelle-hollenberg.jpeg",
-      "firstName": "Michelle",
-      "lastName": "Hollenberg",
-      "suffix": "Ph.D.",
-      "position": "Postdoctoral Fellow",
-      "projectDesc": "Michelle focuses on developing strategies for analyzing multiplexed immunofluorescent images to investigate the tumor microenvironment in endometrial carcinoma. I use deep learning, image analysis, and multiomics tools to identify relevant biomarkers and morphological features that correlate with clinical outcomes, such as recurrence and immunotherapy response."
-    },
-    {
       "image": "/images/members/Yuhao-Shi.jpeg",
       "firstName": "Tom",
       "lastName": "Shi",
@@ -128,6 +120,13 @@
       "lastName": "Grivainis",
       "position": "Scientific Programmer",
       "projectDesc": "Mark transforms complex biological data into insightful visualizations, leveraging cloud-based technologies to enable researchers and scientists to explore and understand intricate patterns. His expertise lies in developing interactive and scalable visualization tools that empower data-driven discovery in the life sciences."
+    },
+    {
+      "image": "/images/members/alessia-tosca.png",
+      "firstName": "Alessia",
+      "lastName": "Tosca",
+      "position": "Data analyst",
+      "projectDesc": "Alessia applies machine learning methods and in silico biological design to address challenges in global health, ecology and precision medicine."
     }
   ],
   "Interns / Visitors / Rotation Students / Master's Students": [
